@@ -1,7 +1,7 @@
 [package]
 name = "msingi_accounting"
 version = "0.14.8"
-description = "Offline-first small business accounting"
+description = "Offline-first small and medium enterprise accounting"
 authors = ["GTN Global Network"]
 publish = false
 edition = "2021"

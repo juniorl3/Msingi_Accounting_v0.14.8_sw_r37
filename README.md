@@ -10,7 +10,7 @@ See `MILESTONE_V0.6.4.md` and the builder-level `READ_ME_FIRST.txt` for release 
 
 # Msingi Accounting — Phase 1 macOS source
 
-Offline-first desktop accounting foundation for universal small businesses. Base currency: TZS.
+Offline-first desktop accounting foundation for small and medium enterprises. Base currency: TZS.
 Built with Tauri 2 + React + TypeScript + SQLite. The same frontend and data model are intended to support a Windows build in Phase 2.
 
 ## Current prototype features

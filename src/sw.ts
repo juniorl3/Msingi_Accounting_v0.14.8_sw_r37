@@ -5,7 +5,7 @@
 export const SW: Record<string, string> = {
   // ---- start-up, shell, navigation
   "Database could not start": "Hifadhidata haikuweza kuanza", "Preparing your offline workspace…": "Inaandaa eneo lako la kazi bila mtandao…", "Msingi Accounting": "Msingi Accounting",
-  "Accounting": "Uhasibu", "Local workspace": "Eneo la kazi la ndani", "Offline mode enabled": "Hali ya nje ya mtandao imewashwa", "Small business accounting · TZS": "Uhasibu wa biashara ndogo · TZS",
+  "Accounting": "Uhasibu", "Local workspace": "Eneo la kazi la ndani", "Offline mode enabled": "Hali ya nje ya mtandao imewashwa", "Small and Medium Enterprises accounting · TZS": "Uhasibu wa biashara ndogo na za kati · TZS",
   "Touch mode": "Hali ya mguso", "PC mode": "Hali ya kompyuta", "Lock": "Funga skrini", "Sign out": "Toka", "Lock the screen. Your sale stays as it is.": "Funga skrini. Mauzo yako yanabaki kama yalivyo.",
   "TZS · Tanzanian Shilling": "TZS · Shilingi ya Tanzania", "New journal": "Jarida jipya", "Add transaction": "Ongeza muamala", "Back up now": "Hifadhi nakala sasa",
   "View-only account": "Akaunti ya kuangalia tu", "You can open, filter, print and export every report. Nothing can be added, changed or deleted from this account.": "Unaweza kufungua, kuchuja, kuchapisha na kuhamisha kila ripoti. Hakuna kinachoweza kuongezwa, kubadilishwa au kufutwa kutoka akaunti hii.",

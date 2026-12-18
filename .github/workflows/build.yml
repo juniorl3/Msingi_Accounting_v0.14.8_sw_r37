@@ -19,13 +19,17 @@ jobs:
             os: macos-15-intel
             target: x86_64-apple-darwin
           - name: mac-apple-silicon
-            os: macos-latest
+            os: macos-14
             target: aarch64-apple-darwin
+            optional: true
           - name: windows
             os: windows-latest
             target: x86_64-pc-windows-msvc
     runs-on: ${{ matrix.os }}
     name: ${{ matrix.name }}
+    # GitHub's Apple Silicon runners are sometimes short of capacity; a job that never starts must not hold up the rest.
+    timeout-minutes: 60
+    continue-on-error: ${{ matrix.optional == true }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

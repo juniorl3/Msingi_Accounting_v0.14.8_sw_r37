@@ -28,7 +28,7 @@ export function docHtml(d: PrintableDoc): string {
   const totals = d.totals.map(t => { const core = `${esc(t.label)}: ${esc(t.value)}`; return `<p style="text-align:right">${t.strong ? `<b>${core}</b>` : core}${t.suffix ? ` ${esc(t.suffix)}` : ""}</p>`; }).join("");
   return `<!doctype html><meta charset="utf-8"><title>${esc(d.number)}</title><style>body{font:13px sans-serif;margin:24px}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ccc;padding:6px;text-align:left}h1{font-size:20px}</style>
 <h1>${esc(d.heading)}</h1><p>${meta}</p>
-<table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>${totals}${d.note ? `<p>Note: ${esc(d.note)}</p>` : ""}`;
+<table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>${totals}${d.note ? d.note.split("\n").filter(x => x.trim()).map((x, i) => `<p>${i === 0 ? "Note: " : ""}${esc(x)}</p>`).join("") : ""}`;
 }
 
 // ---------- purchase order ----------
@@ -124,6 +124,6 @@ export function quotationDoc(q: QuotePrintInput, seller: InvoiceSeller, money: (
     columns: ["Item", "Quantity", "Unit price", "Value"],
     rows: q.lines.map(l => [l.name, l.qtyText, money(l.unitPrice), money(l.net)]),
     totals,
-    note: notes.join(" "),
+    note: notes.join("\n"),
   };
 }

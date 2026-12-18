@@ -2,7 +2,7 @@
 // A test checks the installer and package files carry the same owner name and copyright line.
 export const ABOUT = {
   product: "Msingi Accounting",
-  tagline: "Offline accounting and point of sale for small businesses",
+  tagline: "Offline accounting and point of sale for small and medium enterprises",
   owner: "GTN Global Network",   // owner and developer
   address: "Arusha, Tanzania",
   year: 2026,
